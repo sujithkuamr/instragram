@@ -1,0 +1,170 @@
+body {
+    margin: 0;
+    background-color: #000;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 0%;
+    margin-top: -30px;
+    margin-bottom: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 360px;
+    margin: 40px auto;
+}
+
+.login-box {
+    background:black;
+    padding:50px;
+    border: 1px solid #222;
+    border-radius: 8px;
+}
+
+.logo {
+   width: 1000px;
+   max-width: 100px;
+   height: -200px;
+   margin-top: -10px;
+   margin-bottom: -20px;
+   margin-right: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    font-size: 14px;
+    background-color: #000;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: -10px;
+    top: 20px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+.toggle-password :hover {
+    text-decoration: underline; /* Add underline on hover */
+    color: #777; /* Optional: change color on hover */
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0569ffa4;
+    border: none;
+    color: #a5a3a3;
+    margin-top: 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.or {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.or .line {
+    flex: 1;
+    height: 1px;
+    background-color: #333;
+}
+
+.or p {
+    margin: 0 10px;
+    font-size: 12px;
+}
+
+.fb-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1877f2;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.fb-icon {
+    width: 18px;
+    margin-right: 5px;
+}
+
+.forgot {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+     text-decoration: none;
+    color:white;
+    margin-top: 20px;
+    padding-bottom: -200px;
+    font-weight: 500px;
+}
+
+.signup-box {
+    background: black;
+    border: 1px solid #222;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.signup-box a {
+    color: #0095f6;
+    text-decoration: none;
+}
+
+footer {
+    margin-top: 60px;
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: #A8A8A8;       /* Light grey like your screenshot */
+    text-decoration: none; /* Remove underline normally */
+    font-size: 12px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline; /* Add underline on hover */
+    color: #777; /* Optional: change color on hover */
+}
+
+
+
+.footer-bottom {
+    margin-top: 10px;
+    color: #777;
+}
